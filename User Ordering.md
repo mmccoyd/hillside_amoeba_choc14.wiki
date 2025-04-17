@@ -1,4 +1,5 @@
-I've ordered from JLC, which seems good for small personal runs.
+I've ordered from [JLCPCB](https://jlcpcb.com/),
+    which seems good for small personal runs.
 
 ## Part alternatives
 
@@ -15,6 +16,9 @@ Suitable JLC stock numbers include:
 - SOD-123: C81598
 
 ## Order process
+
+For JLC, these are the steps of their order page process and the
+settings I've used.
 
 ### Board order settings
 
