@@ -19,6 +19,11 @@ The columns and rows mirror the layout and spacing that is typical
 But it is so small that the insulation will fit into the solder holes,
     so be careful you solder the wire, not the insulation.
 
+## You want some extra slack between the Amoebas
+
+Slack is needed for maneuvering one amoeba above its socket and switch while
+    its neighbors are already fixed in place within their sockets.
+
 ## Solder on top of the pads, not through them
 
 The switch sits directly on the front of the amoeba,

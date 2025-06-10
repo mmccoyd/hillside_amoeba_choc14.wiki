@@ -8,7 +8,6 @@ This wiki describes ordering and some use for the Amoeba Choc 14 for
 See the repo [readme](https://github.com/mmccoyd/hillside_amoeba_choc14)
     for an overview.
 The amoeba were designed for use in the
-    __Not yet released__
     [Hillside Dactyl 50](https://github.com/mmccoyd/hillside_dactyl_50)
 which shows more about their use.
 
