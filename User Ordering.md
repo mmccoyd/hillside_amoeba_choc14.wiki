@@ -35,7 +35,7 @@ These are the settings I've used.
     -   Confirm production file: I usually do yes when PCBA is involved.
     -   Mark on PCB: Order number(Specify a location)
 
-- Board cost: ~$12 for 5 panels, so two small Dactyl keyboards.
+-   Board cost: ~$12 for 5 panels, so two small Dactyl keyboards.
 
 
 ### PCBA settings
@@ -46,16 +46,14 @@ These are the settings I've used.
 -   Tooling holes: Added by customer
 -   Confirm placement: Yes
 -   (Part Selection: By Customer)
-
 -   (Advanced options default)
-
-- PCBA cost: ~$12
+-   PCBA cost: ~$12
 
 
 ### Bill of Materials
 
 File preview:
-At times this faster quick and dirty preview has flipped the wording
+At times this faster quick-and-dirty preview has flipped the wording
 on the panel back.
 But the better viewer on the main order page has been correct,
 for the same upload.
@@ -94,7 +92,7 @@ But, you may need, or want, to switch to
 
 Suitable JLC stock numbers include:
 
-- SOD-323: C2128
-- SOD-123: C81598
+- SOD-323: C2128    small
+- SOD-123: C81598   larger
 
 

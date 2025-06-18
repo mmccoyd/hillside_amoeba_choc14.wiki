@@ -5,6 +5,9 @@
 
 This wiki describes ordering and some use for the Amoeba Choc 14 for
     Dactyl keyboards.
+They are designed for Choc v1 switches, SOD-323 diodes with PCBA,
+    and Mill-Max 7305 (or similar) sockets.
+
 See the repo [readme](https://github.com/mmccoyd/hillside_amoeba_choc14)
     for an overview.
 The amoeba were designed for use in the
@@ -15,6 +18,7 @@ which shows more about their use.
 People ordering as-is should look at these wiki pages
 
 -   [User Ordering](./User%20Ordering)
+-   [User Parts](./User%20Parts)
 -   [User Wiring suggestions](./User%20Wiring%20suggestions)
 
 For those interested in understanding or modifying the design
