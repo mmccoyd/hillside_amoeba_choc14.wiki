@@ -83,16 +83,5 @@ Confirm that the diode images have their negative end, with a '-' sign or a bar,
 
 ## Alternative diodes
 
-It is possible that the diodes listed could be out of stock,
-    though the release file diodes are very common.
-Various other diodes would work fine.
-Using the existing size of SOD-323 will be the easiest.
-But, you may need, or want, to switch to
-  a SOD-123 footprint and recreate the panel.
-
-Suitable JLC stock numbers include:
-
-- SOD-323: C2128    small
-- SOD-123: C81598   larger
-
-
+See the [Parts](./User%parts) page for alternatives if the
+    diodes in the PCBA files are out of stock.

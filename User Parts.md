@@ -7,7 +7,7 @@ The diode can be done with PCBA by many PCB fabricators.
 
 |   | Part           | Type                     | Num | Cost | Shop     |
 |---| ---            | ---                      | ---:| ---: | ---      |
-|   | Diode          | SOD-323                  | 1 per amoeba |   |          |
+|   | Diode          | SOD-123                  | 1 per amoeba |   |          |
 |   | Socket         | Mill-Max  7305-0-15-15-47-27-10-0  | 2 per amoeba | \$33 / 100 | [Mouser][Mouser-millmax], [DigiKey][DigiKey-millmax] |
 |   | Switch         | Choc v1                  | 1 per amoeba  |        |            |   |
 |   | Wire single    | 30 AWG silicone stranded, between amoeba   |  |  \$5 | [Adafruit][Adafruit-wiresilicone]  |
@@ -21,7 +21,28 @@ The diode can be done with PCBA by many PCB fabricators.
 
 ## Diode
 
+The amoeba use a small-signal diode in the SOD-123 form factor,
+    for which 1N4148 is most commonly used.
 
+If you're hand soldering the diodes,
+a widely available manufacturer is the Vishay with their 1N4148W available from
+[AdaFruit](https://www.adafruit.com/product/5099) \$5/100,
+[Mouser](https://www.mouser.com/ProductDetail/Vishay-Semiconductors/1N4148W-E3-08?qs=bTzheeSci6TVjpxfjjRVMw%3D%3D),
+[DigiKey](https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148W-E3-08/3104405).
+SOD-123F diodes, with flat legs, have the same general footprint
+    and can be easier to handle, but aren't as common.
+
+If you're doing PCBA and the diodes in the PCBA files are out of stock,
+    [JLC Parts](https://jlcpcb.com/parts/2nd/Diodes/Switching_Diodes_2952)
+    has many SOD-123 1N4148W signal diodes
+Using the basic or preferred level parts will be more economical.
+
+-   Basic: C81598
+-   Preferred: C7420318
+-   Extended: C2099, plus many others.
+
+Alpha.3 and prior used the smaller SOD-323 diodes
+    of which JLC has C2128 for PCBA.
 
 ## Mill-Max
 

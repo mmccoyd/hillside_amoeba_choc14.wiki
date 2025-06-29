@@ -6,7 +6,8 @@
 This wiki describes ordering and some use for the Amoeba Choc 14 for
     Dactyl keyboards.
 They are designed for Choc v1 switches, SOD-323 diodes with PCBA,
-    and Mill-Max 7305 (or similar) sockets.
+    and Mill-Max 7305 (or similar) sockets,
+    with a physical diode configuration of column anode+ to row cathode-.
 
 See the repo [readme](https://github.com/mmccoyd/hillside_amoeba_choc14)
     for an overview.
