@@ -22,6 +22,11 @@ People ordering as-is should look at these wiki pages
 -   [User Parts](./User%20Parts)
 -   [User Wiring suggestions](./User%20Wiring%20suggestions)
 
+For designing a Dactyl around them,
+    the [switch socket dimensions](./Dactyl%20socket)
+    used in the Hillside Dactyl 50 may help.
+Eventually I may get a build123D model of that up.
+
 For those interested in understanding or modifying the design
 
 -   [Design notes](./Design%20notes)
